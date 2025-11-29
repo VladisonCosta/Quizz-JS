@@ -1,0 +1,77 @@
+[
+    {
+        "pergunta": "O que é um pixel?",
+        "opcoes": ["Unidade de cor da imagem", "Tipo de codec", "Arquivo de vídeo", "Extensão de áudio"],
+        "correta": 0
+    },
+    {
+        "pergunta": "O que significa FPS?",
+        "opcoes": ["Frames por segundo", "Fator de pixel simples", "Formato padrão de som", "Filtro progressivo de áudio"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Qual é um formato de vídeo?",
+        "opcoes": ["MP4", "JPEG", "PNG", "MP3"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Codec é:",
+        "opcoes": ["Um método de compressão", "Um tipo de câmera", "Um modelo de televisão", "Uma extensão de imagem"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Resolução é:",
+        "opcoes": ["Quantidade de pixels na tela", "Quantidade de áudio por minuto", "Tamanho do arquivo MP3", "Tipo de animação"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Qual FPS é mais fluído?",
+        "opcoes": ["60 fps", "15 fps", "5 fps", "10 fps"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Vídeo digital é composto por:",
+        "opcoes": ["Quadros", "Ondas sonoras", "Pixels sonoros", "Vetores matemáticos"],
+        "correta": 0
+    },
+    {
+        "pergunta": "MPEG e H.264 são:",
+        "opcoes": ["Codecs", "Câmeras", "Impressoras", "Microfones"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Um arquivo .MID é:",
+        "opcoes": ["Música MIDI", "Foto matricial", "Vídeo compactado", "Codec de áudio"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Compressão serve para:",
+        "opcoes": ["Reduzir tamanho do arquivo", "Aumentar volume", "Criar animações", "Melhorar a lente da câmera"],
+        "correta": 0
+    },
+    {
+        "pergunta": "O que é bitrate?",
+        "opcoes": ["Quantidade de dados por segundo", "Resolução da câmera", "Tipo de vetor", "Extensão de áudio"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Qual é um exemplo de imagem vetorial?",
+        "opcoes": ["Arquivo SVG", "Arquivo JPG", "Arquivo BMP", "Arquivo TIFF"],
+        "correta": 0
+    },
+    {
+        "pergunta": "FPS muito baixo causa:",
+        "opcoes": ["Travamentos e baixa fluidez", "Som mais alto", "Cores mais vibrantes", "Compressão melhor"],
+        "correta": 0
+    },
+    {
+        "pergunta": "O vídeo é formado por:",
+        "opcoes": ["Sequência de imagens", "Sons contínuos", "Ondas vetoriais", "Arquitetura MIDI"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Qual é um exemplo de vídeo de alta definição?",
+        "opcoes": ["1080p", "240p", "144p", "360p"],
+        "correta": 0
+    }
+]
