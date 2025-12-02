@@ -10,21 +10,33 @@
 <body>
 
     <header>
-        <h1>Mundo do Vídeo Digital</h1>
+        <h1 onclick="carregarPrincipal()">Mundo do Vídeo Digital</h1>
         <p>Um sistema educacional multimídia interativo</p>
     </header>
 
     <nav class="menu">
-        <button onclick="carregarPagina('conceitos')">Conceitos Básicos</button>
-        <button onclick="carregarPagina('formatos')">Formatos e Codecs</button>
-        <button onclick="carregarMatricial()">Matricial</button>
+        <button onclick="carregarPrincipal()">Início</button>
+        <button onclick="carregarConceitos()">Conceitos Básicos</button>
+        <button onclick="carregarMatricial()">Imagens e Animações</button>
         <button onclick="carregarQuiz()">Quiz</button>
     </nav>
 
     <main id="conteudo">
         <h2>Bem-vindo!</h2>
-        <p>Escolha um dos tópicos acima para iniciar sua navegação.</p>
+        <p>Este software educacional foi desenvolvido para guiá-lo na compreensão dos principais conceitos, tecnologias e aplicações do vídeo digital, um dos pilares mais importantes dos sistemas multimídia modernos. Aqui, você encontrará conteúdos interativos, exemplos visuais, explicações detalhadas e atividades que vão transformar seu aprendizado em uma experiência dinâmica e envolvente.</p>
+        <br>
+        <br>
+        <h3>Vídeo digital</h3>
+       <video width="100%" height="100%" controls>  <source src="assets/video/ELDEN RING Shadow of the Erdtree _ Story Trailer.mp4" type="video/mp4"></video>
+       <p>O vídeo foi criado para mostrar as possibilidades estéticas e funcionais do vídeo digital em um sistema multimídia. Ele exibe movimentos fluidos, cortes bem definidos e composições visuais que atraem a atenção do usuário e definem o ambiente da plataforma. A mescla de cenas, transições e elementos gráficos gera um fluxo visual harmonioso, evidenciando como o vídeo pode tornar a interface mais dinâmica, atraente e expressiva, mesmo sem recorrer a narrações ou explicações diretas. Sua presença destaca a importância do vídeo como uma ferramenta fundamental em ambientes educacionais contemporâneos.</p>
+        <br>
+        <h3>Audio (som digitalizado .midi)</h3>
+        <audio controls> <source src="assets/audios/Pearl Jam - Black (Guitar only) [rKoGmtRp-N8].mp3" type="audio/mp3"></audio>
+        <br>
+       <p>O áudio que acompanha esta seção foi criado para aprimorar a ambientação e demonstrar o uso de som digitalizado em um sistema multimídia. Ele emprega texturas sonoras suaves, efeitos sutis e uma composição cuidadosamente elaborada para estabelecer um ambiente acolhedor e imersivo. Esse áudio ilustra como o som pode enriquecer a experiência visual, intensificando a sensação de presença e tornando a navegação mais cativante. Embora seja apenas um exemplo, ele demonstra a relevância do áudio como um elemento fundamental para o desenvolvimento de interfaces multimídia mais abrangentes.</p>
     </main>
+
+    
 
     <script src="script.js"></script>
 </body>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo do Vídeo Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+       <h1 onclick="carregarPrincipal()">Mundo do Vídeo Digital</h1>
+    <p>Um sistema educacional multimídia interativo</p>
+</header>
+
+<nav class="menu">
+    <button onclick="carregarPrincipal()">Início</button>
+    <button onclick="carregarConceitos()">Conceitos Básicos</button>
+    <button onclick="carregarMatricial()">Imagens e Animações</button>
+    <button onclick="carregarQuiz()">Quiz</button>
+</nav>
+
+<main id="conteudo">
+    <h2>Imagens Digitais e Animações</h2>
+    <p>
+        Nesta seção você encontra exemplos práticos de mídias fundamentais dos sistemas multimídia: 
+        imagens matriciais, gráficos vetoriais e animações. 
+        Cada recurso demonstra uma forma diferente de representar elementos visuais dentro de um ambiente digital.
+    </p>
+
+    <!-- ===================== CARDS ======================= -->
+
+    <section class="cards-container">
+
+        <!-- CARD 1 – Matricial -->
+        <div class="card">
+            <h3>Imagem Matricial (Pixels)</h3>
+            <img src="assets/images/aaa.jpeg" width="100%" height="100%">
+            <p>
+                As imagens matriciais são formadas por pixels, pequenos pontos de cor que, juntos, compõem a imagem. Quanto maior a resolução, maior o nível de detalhe. Esta foto foi produzida pela equipe e demonstra o uso de pixels na construção visual de uma cena real.
+            </p>
+        </div>
+
+        <!-- CARD 2 – Vetorial -->
+        <div class="card">
+            <h3>Imagem Vetorial (SVG)</h3>
+            <img src="assets/imagens_vetoriais/ondas_sonoras.svg" width="100%" height="100%">
+            <p>
+                Diferente das imagens matriciais, as imagens vetoriais são criadas por formas geométricas, 
+    curvas e equações matemáticas. Este gráfico de ondas sonoras demonstra como vetores podem 
+    representar fenômenos físicos de forma escalável e precisa, sendo ideais para diagramas, 
+    ilustrações técnicas e símbolos utilizados em interfaces multimídia.
+            </p>
+        </div>
+
+        <!-- CARD 3 – FPS e Resoluções -->
+        <div class="card">
+            <h3>FPS e Resoluções</h3>
+            <p>A qualidade visual de um vídeo digital é determinada, sobretudo, por dois elementos: resolução e taxa de quadros por segundo (FPS). A resolução determina o nível de detalhe da imagem, sendo avaliada pela quantidade de pixels na horizontal e na vertical. Elementos exibidos tornam-se mais nítidos e definidos com o aumento da resolução.Por outro lado, o FPS indica quantas imagens ou quadros são exibidos por segundo. Vídeos com FPS mais altos proporcionam movimentos mais suaves e naturais, ao passo que valores mais baixos resultam em animações mais rígidas ou fragmentadas. Esses dois aspectos atuam em conjunto: a resolução determina a qualidade visual, enquanto o FPS regula a percepção do movimento. Entender essa conexão é fundamental para compreender a construção e a otimização do vídeo digital em sistemas multimídia.
+            <br>
+        </div>
+    </section>
+
+
+    <!-- ===================== CANVAS ======================= -->
+    <h2>Animações</h2>
+    <p>
+        Abaixo estão dois exemplos de animações. 
+        Elas mostram como gráficos animados podem ser integrados em sistemas multimídia para representar movimentos, transformações e interações em tempo real.
+    </p>
+
+    <div class="canvas-box">
+        <img src="assets/animations/596951_brutalleschi_mccree-pixel-animation.gif" width="45%" height="50%">
+
+        <img src="assets/animations/596953_brutalleschi_genji-pixel-animation.gif" width="45%" height="50%">
+    </div>
+
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -3,7 +3,13 @@ function carregarQuiz() {
 }
 
 function carregarMatricial() {
-    window.location.href = 'matricial.html';
+    window.location.href = 'imagensanim.html';
+}
+function carregarConceitos() {
+    window.location.href = 'conceitos.html';
+}
+function carregarPrincipal() {
+    window.location.href = 'index.html';
 }
 
 function iniciarQuiz() {
